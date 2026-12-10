@@ -1,6 +1,6 @@
 cask "dockspark" do
-  version "0.5.0"
-  sha256 "90c0f9369d67eb33e6939b1cac008ec70277f7c176c0f2a1aa0e50fb08e85eff"
+  version "0.5.2"
+  sha256 "4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1"
 
   url "https://github.com/DockSpark/DockSpark/releases/download/v#{version}/DockSpark-#{version}.dmg"
   name "DockSpark"
